@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+dataset/training.1600000.processed.noemoticon.csv
+dataset/*.joblib
+dataset/*.pt
